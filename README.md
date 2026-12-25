@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/github-banner.png" alt="Illustrated Java backend developer banner" width="100%" />
+<img src="github-banner.png" alt="Illustrated Java backend developer banner" width="100%" />
 
 # Hi, I'm Akilan 👋
 
