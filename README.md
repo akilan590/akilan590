@@ -1,86 +1,73 @@
+<div align="center">
+
+<img src="assets/github-banner.png" alt="Illustrated Java backend developer banner" width="100%" />
+
 # Hi, I'm Akilan 👋
 
-### Java Backend Developer | Spring Boot | Backend Security
+### Java Backend Developer | Spring Boot | API Security | AI Integration
 
-I'm a Computer Science Engineering student passionate about building **secure, reliable, and scalable backend applications** using Java and Spring Boot.
+Building secure, reliable backend applications with Java and Spring Boot.
 
-I enjoy solving real-world problems, writing clean code, learning new technologies, and contributing to open-source projects.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/akilan1/)
+[![GitHub](https://img.shields.io/badge/GitHub-akilan590-181717?style=for-the-badge&logo=github)](https://github.com/akilan590)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:akilan9042@gmail.com)
 
----
-
-## 🛠️ Tech Stack
-
-### 💻 Backend
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring%20Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
-![Spring Data JPA](https://img.shields.io/badge/Spring%20Data%20JPA-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20API-005571?style=for-the-badge)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
-
-### 🔐 Security
-
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
-![RBAC](https://img.shields.io/badge/RBAC-4B0082?style=for-the-badge)
-![OWASP](https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white)
-
-### 🗄️ Database 
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-
-### 🤖 AI
-
-![Spring AI](https://img.shields.io/badge/Spring%20AI-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
-
-### 🌐 Frontend
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### ⚙️ Tools & DevOps
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+</div>
 
 ---
 
-## 🌟 Open Source Contributions
+## 👨‍💻 About Me
 
-I contribute to established open-source projects and collaborate with maintainers through GitHub.
+- 🎓 Final-year **B.E. Computer Science and Engineering** student (2027).
+- ☕ Focused on **Java backend development** with Spring Boot.
+- 🔐 Interested in API security, authentication, authorization and secure coding.
+- 🤖 Exploring AI integration with **Spring AI and Ollama (Llama 3)**.
+- 🤝 Have contributed fixes to open-source projects including **JabRef** and **TEAMMATES**.
+- 🌱 Continuously learning and improving my backend engineering skills.
+- 💼 Seeking entry-level Backend Developer opportunities.
 
-- **JabRef** — Open-source reference management application
-- **TEAMMATES** — Open-source peer feedback management system
+## 🧰 Tech Stack
 
----
+<div align="center">
 
-## 🚀 Projects
+[![My Skills](https://skillicons.dev/icons?i=java,spring,postgres,docker,js,html,css,git,github,postman,maven&perline=6)](https://skillicons.dev)
 
-- **🛡️ API Security Agent** — AI-powered Web Application Firewall
-- **🔐 JWT-Secured Backend API** — Secure REST API with JWT and RBAC
+</div>
 
----
+| Area | Technologies |
+|---|---|
+| Backend | Java, Spring Boot, REST APIs, Maven |
+| Security | Spring Security, JWT Authentication, OWASP Top 10 |
+| Database | PostgreSQL, Spring Data JPA |
+| AI Integration | Spring AI, Ollama, Llama 3 |
+| Frontend | JavaScript, HTML, CSS |
+| Tools & DevOps | Git, GitHub, Docker, Postman |
 
+## 🌍 Open Source
 
----
+I enjoy contributing to open-source software and collaborating with maintainers. I've had contributions merged into **JabRef** and **TEAMMATES**.
 
-## 🎯 Career Goal
+## 📊 GitHub Overview
 
-Looking for an **entry-level Backend Engineer / Java Developer** opportunity where I can contribute to real-world products, solve challenging engineering problems, and grow as a software engineer.
+<div align="center">
 
----
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=akilan590&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Akilan's GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akilan590&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
+
+<img src="https://streak-stats.demolab.com?user=akilan590&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+
+</div>
 
 ## 📫 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Akilan%20N-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
-
-[![Email](https://img.shields.io/badge/Email-akilan9042%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:akilan9042@gmail.com)
+- **LinkedIn:** [linkedin.com/in/akilan1](https://www.linkedin.com/in/akilan1/)
+- **Email:** [akilan9042@gmail.com](mailto:akilan9042@gmail.com)
+- **GitHub:** [github.com/akilan590](https://github.com/akilan590)
 
 ---
 
-⭐ **Thanks for visiting my profile!**
+<div align="center">
+
+*Thanks for visiting my profile!*
+
+</div>
