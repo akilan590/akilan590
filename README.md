@@ -6,7 +6,7 @@
 
 <p>
   <a href="https://readme-typing-svg.demolab.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Consolas&size=18&pause=1000&color=F7C843&center=true&vCenter=true&width=520&lines=Java+Backend+Developer;Spring+Boot+Developer;Open+Source+Contributor" alt="Java Backend Developer | Spring Boot Developer | Open Source Contributor" />
+    <img src="https://readme-typing-svg.demolab.com?font=Consolas&size=18&pause=1000&color=F7C843&center=true&vCenter=true&width=520&lines=Java+Backend+Developer;Spring+Boot+Developer;Open+Source+Contributor" alt="Java Backend Developer | Open Source Contributor" />
   </a>
 </p>
 
@@ -50,10 +50,7 @@ Building secure and reliable backend applications with Java and Spring Boot.
 
 ## 🌱 Open Source Contributions
 
-I enjoy contributing to open-source software and collaborating with maintainers. I've had contributions merged into:
-
-- **JabRef** — contributed a fix for an FTP/FTPS link classification issue and added parameterized unit tests.
-- **TEAMMATES** — improved terminology on the admin search page for clearer user interactions.
+I enjoy contributing to open-source software and collaborating with maintainers. 
 
 ## 📊 GitHub Statistics
 
