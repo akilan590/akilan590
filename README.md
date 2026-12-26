@@ -6,7 +6,7 @@
 
 <p>
   <a href="https://readme-typing-svg.demolab.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Consolas&size=18&pause=1000&color=F7C843&center=true&vCenter=true&width=520&lines=Java+Backend+Developer;Spring+Boot+Developer;Open+Source+Contributor" alt="Java Backend Developer | Open Source Contributor" />
+    <img src="https://readme-typing-svg.demolab.com?font=Consolas&size=18&pause=1000&color=F7C843&center=true&vCenter=true&width=520&lines=Java+Backend+Developer;Open+Source+Contributor" alt="Java Backend Developer | Open Source Contributor" />
   </a>
 </p>
 
